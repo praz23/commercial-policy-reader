@@ -1,0 +1,56 @@
+COMMERCIAL PACKAGE POLICY - COMMON POLICY DECLARATIONS
+Company: Granite Ridge Casualty Company (fictional)
+Policy Number: GRC-CPP-2290417
+Named Insured: Ironline Fabrication LLC
+Mailing Address: 1120 Foundry Road, Paterson, NJ 07501
+Business Description: Structural and miscellaneous metal fabrication; installation of steel stairs and railings at customer job sites
+Form of Business: Limited Liability Company
+Policy Period: 03/01/2026 to 03/01/2027, 12:01 a.m. standard time at the mailing address
+Producer: Harbor Point Insurance Brokers
+Total Premium: $48,760.00 (Property $17,940; General Liability $30,820)
+This policy consists of the following coverage parts: Commercial Property Coverage Part; Commercial General Liability Coverage Part.
+
+COMMERCIAL PROPERTY COVERAGE PART - DECLARATIONS
+Forms: CP 00 10 Building and Personal Property Coverage Form; CP 10 30 Causes of Loss - Special Form; CP 00 30 Business Income (and Extra Expense) Coverage Form
+Premises: 1120 Foundry Road, Paterson, NJ. Construction: joisted masonry, built 1974. Protection class 3. Fully sprinklered.
+Building: Limit $1,800,000. Replacement Cost. Coinsurance 90%.
+Business Personal Property: Limit $950,000. Replacement Cost. Coinsurance 90%.
+Business Income with Extra Expense: Limit $400,000. Coinsurance 50%. Waiting period 72 hours.
+Deductible: $10,000 per occurrence.
+Statement of Values submitted by insured 01/12/2026: Building replacement cost $2,300,000; Business Personal Property $1,150,000; annual net income plus continuing expenses $1,900,000.
+Estimated period of restoration for loss of the main fabrication building: 9 months.
+
+CP 04 11 PROTECTIVE SAFEGUARDS
+Symbol P-1 Automatic Sprinkler System is required at the described premises. As a condition of this insurance, you are required to maintain the protective devices or services listed in the Schedule. We will not pay for loss or damage caused by or resulting from fire if, prior to the fire, you knew of any suspension or impairment in any protective safeguard listed in the Schedule and failed to notify us of that fact.
+
+COMMERCIAL PROPERTY CONDITIONS AND EXCLUSIONS
+Coinsurance. We will not pay the full amount of any loss if the value of Covered Property at the time of loss times the Coinsurance percentage shown for it in the Declarations is greater than the Limit of Insurance for the property.
+Water Exclusion. We will not pay for loss or damage caused by flood, surface water, waves, tides, tidal waves, overflow of any body of water, or mudslide or mudflow.
+Mechanical breakdown, including rupture or bursting caused by centrifugal force, is excluded. No Equipment Breakdown coverage is attached to this policy.
+Vacancy. If the building where loss or damage occurs has been vacant for more than 60 consecutive days before that loss or damage occurs, we will reduce the payment for any loss by 15%.
+Property in transit and property at job sites away from the described premises is covered only up to $10,000.
+
+COMMERCIAL GENERAL LIABILITY COVERAGE PART - DECLARATIONS
+Form: CG 00 01 Commercial General Liability Coverage Form (Occurrence)
+Each Occurrence Limit: $1,000,000
+Damage to Premises Rented to You: $100,000
+Medical Expense Limit: $5,000 any one person
+Personal and Advertising Injury Limit: $1,000,000
+General Aggregate Limit (Other Than Products-Completed Operations): $2,000,000
+Products-Completed Operations Aggregate Limit: $1,000,000
+Classification: 97650 Machine Shops - NOC; 99080 Iron or steel erection - decorative or artistic. Premium basis: payroll $2,450,000 and gross sales $6,800,000.
+
+ENDORSEMENTS ATTACHED TO THE GENERAL LIABILITY COVERAGE PART
+CG 20 10 04 13 Additional Insured - Owners, Lessees or Contractors - Scheduled Person or Organization. Scheduled: Any person or organization you are required by written contract to add as an additional insured, but only with respect to liability caused by your ongoing operations performed for that additional insured.
+CG 21 47 Employment-Related Practices Exclusion.
+CG 21 49 Total Pollution Exclusion Endorsement.
+CG 21 39 Contractual Liability Limitation. The definition of insured contract is amended to delete that part of any other contract or agreement under which you assume the tort liability of another party.
+CG 22 94 Exclusion - Damage to Work Performed by Subcontractors on Your Behalf.
+No Waiver of Transfer of Rights of Recovery Against Others to Us (CG 24 04) is attached.
+No Hired Auto and Non-Owned Auto Liability coverage is provided by this policy.
+
+CONDITIONS
+Duties in the Event of Occurrence, Offense, Claim or Suit. You must see to it that we are notified as soon as practicable of an occurrence or an offense which may result in a claim. If a claim is made or suit is brought against any insured, you must immediately record the specifics of the claim and the date received, and notify us as soon as practicable. You must immediately send us copies of any demands, notices, summonses or legal papers received in connection with the claim or suit.
+Subcontractor Requirement. You must obtain certificates of insurance from all subcontractors showing General Liability limits of at least $1,000,000 each occurrence, and must be named as additional insured on the subcontractor's policy. Failure to do so will result in an additional premium charge at audit.
+Premium Audit. The premium shown is a deposit premium. At the close of each audit period we will compute the earned premium based on actual payroll and gross sales.
+Cancellation. We may cancel this policy by mailing written notice of cancellation at least 10 days before the effective date of cancellation if we cancel for nonpayment of premium, or 30 days before the effective date of cancellation if we cancel for any other reason.
